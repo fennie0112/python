@@ -1,14 +1,14 @@
 class Vehicle:
     def start(self):
-        print("Vehicle is starting...")
+        print("Vehicle is starting")
 
 class Bike(Vehicle):
     def start(self):
-        print("Bike is starting with kick...")
+        print("Bike starts with a kick")
 
 class Car(Vehicle):
     def start(self):
-        print("Car is starting with key...")
+        print("Car starts with a key")
 
 b = Bike()
 c = Car()

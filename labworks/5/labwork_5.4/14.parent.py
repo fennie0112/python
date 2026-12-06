@@ -1,15 +1,15 @@
 class User:
-    def __init__(self, username, email):
-        self.username = username
-        self.email = email
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
 
 class Admin(User):
-    def __init__(self, username, email, role):
-        super().__init__(username, email)   # initialize parent attributes
-        self.role = role
+    def __init__(self, name, age):
+        super().__init__(name, age)
 
-a = Admin("admin01", "admin@example.com", "SuperAdmin")
+    def display(self):
+        print("Name:", self.name)
+        print("Age:", self.age)
 
-print("Username:", a.username)
-print("Email:", a.email)
-print("Role:", a.role)
+obj = Admin("Fennie", 18)
+obj.display()

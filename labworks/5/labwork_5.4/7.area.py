@@ -1,11 +1,12 @@
-class AreaCalculator:
+class Circle:
     @staticmethod
-    def area(r):          # for circle
-        return 3.14 * r * r
+    def area(r):
+        print("Area of Circle:", 3.14 * r * r)
 
-    @classmethod
-    def area_rect(cls, l, w):   # for rectangle
-        return l * w
+class Rectangle:
+    @staticmethod
+    def area(l, b):
+        print("Area of Rectangle:", l * b)
 
-print("Area of Circle:", AreaCalculator.area(5))
-print("Area of Rectangle:", AreaCalculator.area_rect(4, 6))
+Circle.area(5)
+Rectangle.area(10, 5)

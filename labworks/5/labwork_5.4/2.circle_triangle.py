@@ -1,8 +1,20 @@
-def add(a, b):
-    return a + b
+class Shape:
+    def area(self):
+        print("Area of Shape")
 
-# Test with integers
-print("Integers:", add(10, 20))
+class Circle(Shape):
+    def area(self):
+        r = 5
+        print("Area of Circle:", 3.14 * r * r)
 
-# Test with strings
-print("Strings:", add("Hello ", "World"))
+class Rectangle(Shape):
+    def area(self):
+        l = 10
+        b = 5
+        print("Area of Rectangle:", l * b)
+
+c = Circle()
+r = Rectangle()
+
+c.area()
+r.area()

@@ -1,16 +1,15 @@
 class Transport:
     def travel(self):
-        pass
+        print("Transport is travelling")
 
 class Train(Transport):
     def travel(self):
-        print("Travelling by Train...")
+        print("Train travels on railway tracks")
 
 class Plane(Transport):
     def travel(self):
-        print("Travelling by Plane...")
+        print("Plane travels in the sky")
 
-# Create objects
 t = Train()
 p = Plane()
 

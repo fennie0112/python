@@ -4,13 +4,12 @@ class Animal:
 
 class Dog(Animal):
     def speak(self):
-        print("Dog barks: Woof Woof!")
+        print("Dog barks")
 
 class Cat(Animal):
     def speak(self):
-        print("Cat meows: Meow Meow!")
+        print("Cat meows")
 
-# Create objects
 d = Dog()
 c = Cat()
 

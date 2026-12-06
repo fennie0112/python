@@ -1,7 +1,11 @@
 def add(a, b):
     return a + b
 
-print("Integers:", add(10, 20))
+a = input("Enter first string: ")
+b = input("Enter second string: ")
+print("Strings:", add(a, b))
+print()
 
-
-print("Strings:", add("Hello ", "World"))
+a = int(input("Enter first integer: "))
+b = int(input("Enter second integer: "))
+print("Integers:", add(a, b))
