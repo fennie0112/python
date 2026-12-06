@@ -1,0 +1,6 @@
+file = open("notes.txt", "w")
+file.write("Line 1: Python is easy to learn.\n")
+file.write("Line 2: It has numerous libraries.\n")
+file.write("Line 3: File handling is one of its features.\n")
+file.close()
+print("notes.txt created successfully!")
