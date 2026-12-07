@@ -1,9 +1,12 @@
-file = open("sample.txt", "r+")   # r+ = read and write
+file = open("sample.txt", "r+")
 
-print("Existing content:")
+print("Old Content:")
 print(file.read())
 
-# Move cursor to the end before writing
+file.seek(0, 2)
+
 file.write("\nThis file was last modified by adding this sentence.")
+
 file.close()
-print("\nSentence appended successfully!")
+
+print("\nFile updated successfully.")

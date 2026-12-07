@@ -1,11 +1,14 @@
-# Read from source.txt
-source = open("source.txt", "r")
-content = source.read()
-source.close()
+file = open("source.txt", "r")
 
-# Write to backup.txt
-backup = open("backup.txt", "w")
-backup.write(content)
-backup.close()
+content = file.read()
 
-print("File copied successfully from source.txt to backup.txt!")
+file.close()
+
+
+file = open("backup.txt", "w")
+
+file.write(content)
+
+file.close()
+
+print("File copied successfully.")

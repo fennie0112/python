@@ -1,62 +1,46 @@
 from abc import ABC, abstractmethod
 
-class Shape(ABC):
+class MLModel(ABC):
 
     @abstractmethod
-    def area(self):
+    def train(self):
         pass
 
     @abstractmethod
-    def perimeter(self):
+    def predict(self):
         pass
 
 
-class Rectangle(Shape):
+class LinearRegressionModel(MLModel):
 
-    def __init__(self, length, width):
-        self.length = length
-        self.width = width
+    def train(self):
+        print("Linear Regression Model is training")
 
-    def area(self):
-        return self.length * self.width
-
-    def perimeter(self):
-        return 2 * (self.length + self.width)
+    def predict(self):
+        print("Linear Regression Model is predicting")
 
 
-class Circle(Shape):
+class DecisionTreeModel(MLModel):
 
-    def __init__(self, radius):
-        self.radius = radius
+    def train(self):
+        print("Decision Tree Model is training")
 
-    def area(self):
-        return 3.14 * self.radius * self.radius
-
-    def perimeter(self):
-        return 2 * 3.14 * self.radius
+    def predict(self):
+        print("Decision Tree Model is predicting")
 
 
 # Creating objects
 
-r = Rectangle(10, 5)
-c = Circle(7)
-
-print("Rectangle Area:", r.area())
-print("Rectangle Perimeter:", r.perimeter())
-
-print("\nCircle Area:", c.area())
-print("Circle Perimeter:", c.perimeter())
+model1 = LinearRegressionModel()
+model2 = DecisionTreeModel()
 
 
-# Child class without implementing perimeter()
+# Using same methods
 
-class Triangle(Shape):
+print("Linear Regression:")
+model1.train()
+model1.predict()
 
-    def area(self):
-        return 50
-
-
-try:
-    t = Triangle()
-except TypeError as e:
-    print("\nError:", e)
+print("\nDecision Tree:")
+model2.train()
+model2.predict()

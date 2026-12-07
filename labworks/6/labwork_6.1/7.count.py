@@ -1,18 +1,13 @@
-file = open("sample.txt", "r")
+file = open("notes.txt", "r")
+
 content = file.read()
 
-# Count characters
-char_count = len(content)
+words = content.split()
+characters = len(content)
+lines = content.splitlines()
 
-# Count words
-word_count = len(content.split())
-
-# Count lines
-file.seek(0)          # go back to start of file
-line_count = len(file.readlines())
+print("Total Words:", len(words))
+print("Total Characters:", characters)
+print("Total Lines:", len(lines))
 
 file.close()
-
-print("Total Characters:", char_count)
-print("Total Words:", word_count)
-print("Total Lines:", line_count)
