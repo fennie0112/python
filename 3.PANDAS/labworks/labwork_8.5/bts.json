@@ -1,0 +1,20 @@
+[
+    {
+        "Name": "Fennie",
+        "Age": 18,
+        "City": "Rajkot",
+        "Marks": 85
+    },
+    {
+        "Name": "Riya",
+        "Age": 19,
+        "City": "Ahmedabad",
+        "Marks": 90
+    },
+    {
+        "Name": "Priya",
+        "Age": 18,
+        "City": "Surat",
+        "Marks": 78
+    }
+]
