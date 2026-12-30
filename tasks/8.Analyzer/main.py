@@ -1,16 +1,30 @@
+from Modules.Create_Numpy_array import Create_Numpy_array
+from Modules.indexing_slicing import indexing_slicing
+from Modules.Mathematical_Operations import mathematical_operations
+from Modules.combine_split import combine_split
+from Modules.search_sort_filter import search_sort_filter
+from Modules.aggregates_statistics import aggregates_statistics
+
+#---------------------------------------------------------------------------------------------------------------------------
+
 print()
 print("="*20,"Wellcome to Numpy Analyzer","="*20)
 print()
 
 import numpy as np
 
+#----------------------------------------------------------------------------------------------------------------------
+
 while True:
+
+    print()
     print("1.Create Numpy Array")
-    print("2.Perform Mathematicl Operations")
-    print("3.Combine and Split Arrays")
-    print("4.Search, Sort and Filter Arrays")
-    print("5.Compute Aggregates and Statistic")
-    print("6.Exit")
+    print("2.Indexing and Slicing Arrays")
+    print("3.Perform Mathematical Operations")
+    print("4.Combine and Split Arrays")
+    print("5.Search, Sort and Filter Arrays")
+    print("6.Compute Aggregates and Statistic")
+    print("7.Exit")
     print()
 
 
@@ -20,36 +34,54 @@ while True:
 
 
     if(choice==1):
-        print("\nYou Choose","."*8)
-        print("1.Create Numpy Array")
-        print()
+         
+         Create_Numpy_array()
+
+#--------------------------------------------------------------------------------------------------------------------------
+
 
     elif(choice==2):
-        print("\nYou Choose","."*8)
-        print("2.Perform Mathematicl Operations")
-        print()
+
+       indexing_slicing()
+
+
+#--------------------------------------------------------------------------------------------------------------------------
 
     elif(choice==3):
-        print("\nYou Choose","."*8)
-        print("3.Combine and Split Arrays")
-        print()
+         
+        mathematical_operations()
 
+
+#--------------------------------------------------------------------------------------------------------------------------
+    
     elif(choice==4):
-        print("\nYou Choose","."*8) 
-        print("4.Search, Sort and Filter Arrays")
-        print()
+        
+        combine_split()
 
 
+#--------------------------------------------------------------------------------------------------------------------------
+   
     elif(choice==5):
-        print("\nYou Choose","."*8) 
-        print("5.Compute Aggregates and Statistic")
-        print()
+        
+        search_sort_filter()
+
+        
+#--------------------------------------------------------------------------------------------------------------------------
 
     elif(choice==6):
+       
+       aggregates_statistics()
+
+#--------------------------------------------------------------------------------------------------------------------------
+
+
+    elif(choice==7):
           print("\nYou Choose","."*8) 
-          print("6.Exit")
+          print("7.Exit")
           print("*****Thank you for using The Numpy Analyzer*****")
           break
+    
+#--------------------------------------------------------------------------------------------------------------------------
 
     else:
             print("\nYou entered invalid choice")
